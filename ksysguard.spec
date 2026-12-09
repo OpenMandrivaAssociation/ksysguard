@@ -20,6 +20,7 @@ BuildRequires: pkgconfig(udev)
 BuildRequires: lm_sensors-devel
 BuildRequires: cmake(KF5DocTools)
 BuildRequires: cmake(ECM)
+BuildRequires: extra-cmake-modules-plasma5
 BuildRequires: cmake(Qt5)
 BuildRequires: cmake(KF5SysGuard)
 BuildRequires: cmake(KF5NewStuff)
